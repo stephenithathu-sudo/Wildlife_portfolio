@@ -1,0 +1,112 @@
+.field-notes-controls {
+  padding-top: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--color-stone);
+}
+
+.field-notes-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.field-notes-filter__btn {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid transparent;
+  padding: 6px 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-charcoal-muted);
+  cursor: pointer;
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.field-notes-filter__btn:hover {
+  color: var(--color-charcoal);
+}
+
+.field-notes-filter__btn.is-active {
+  color: var(--color-forest);
+  border-bottom-color: var(--color-forest);
+}
+
+.field-notes-list {
+  padding-top: 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+}
+
+.field-note {
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 48px;
+  padding-bottom: 64px;
+  border-bottom: 1px solid var(--color-stone);
+  align-items: start;
+}
+
+.field-note:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.field-note__facts {
+  margin: 20px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.field-note__facts dt {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-charcoal-muted);
+}
+
+.field-note__facts dd {
+  margin: 2px 0 0;
+  font-size: 0.875rem;
+  color: var(--color-charcoal);
+}
+
+.field-note__content-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: var(--reading-width);
+}
+
+.field-note__observation {
+  color: var(--color-charcoal);
+}
+
+.field-note__takeaway {
+  margin-top: 8px;
+  padding: 18px 22px;
+  border-left: 2px solid var(--color-forest);
+  background-color: var(--color-stone-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-note__image {
+  margin-top: 16px;
+}
+
+@media (max-width: 860px) {
+  .field-note {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-bottom: 48px;
+  }
+
+  .field-note__facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  }
+}

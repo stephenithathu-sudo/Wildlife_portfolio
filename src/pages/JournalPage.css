@@ -1,0 +1,27 @@
+.journal-list {
+  padding-top: 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.journal-list__item {
+  padding-bottom: 64px;
+  border-bottom: 1px solid var(--color-stone);
+}
+
+.journal-list__item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+@media (max-width: 640px) {
+  .journal-list {
+    padding-top: 36px;
+    gap: 44px;
+  }
+
+  .journal-list__item {
+    padding-bottom: 44px;
+  }
+}

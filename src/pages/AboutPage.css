@@ -1,0 +1,199 @@
+/* SECTION 1 — INTRODUCTORY HERO */
+.about-hero {
+  padding-top: 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.about-hero__text {
+  max-width: 56ch;
+}
+
+.about-hero__title {
+  margin-top: 12px;
+}
+
+.about-hero__sub {
+  margin-top: 18px;
+}
+
+/* SECTION HEADERS */
+.about-section-head {
+  margin-bottom: 40px;
+}
+
+.about-section-head h2 {
+  margin-top: 10px;
+}
+
+/* SECTION 2 — PERSONAL INTRODUCTION */
+.about-intro {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.about-intro__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* SECTION 3 — THE JOURNEY */
+.about-journey {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.about-journey__row {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-journey__row--reverse {
+  grid-template-columns: 1.1fr 1fr;
+}
+
+.about-journey__text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* SECTION 4 — LIFE IN THE FIELD */
+.about-field {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 52px;
+  align-items: start;
+}
+
+.about-field__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.about-field__gallery {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* SECTION 5 — PHOTOGRAPHY PHILOSOPHY */
+.about-philosophy {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.about-philosophy__statement {
+  max-width: 64ch;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-left: 28px;
+  border-left: 2px solid var(--color-sand);
+}
+
+.about-philosophy__quote {
+  font-size: clamp(1.625rem, 2.6vw, 2.25rem);
+  line-height: 1.24;
+  font-style: italic;
+}
+
+/* SECTION 6 — WHAT I SHARE */
+.about-share {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 44px;
+}
+
+.about-share__col {
+  border-top: 1px solid var(--color-stone);
+  padding-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.about-share__num {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--color-sand);
+}
+
+/* SECTION 7 — LOOKING AHEAD */
+.about-ahead {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* SECTION 8 — CLOSING CTA */
+.about-closing {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 44px 48px;
+  background-color: var(--color-stone-subtle);
+  border: 1px solid var(--color-stone);
+}
+
+.about-closing h2 {
+  margin-top: 10px;
+}
+
+.about-closing__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+@media (max-width: 960px) {
+  .about-intro,
+  .about-journey__row,
+  .about-journey__row--reverse,
+  .about-field {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .about-journey__row--reverse .about-journey__media {
+    order: 2;
+  }
+
+  .about-share {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-hero {
+    padding-top: 32px;
+    gap: 28px;
+  }
+
+  .about-field__gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .about-philosophy__statement {
+    padding-left: 18px;
+  }
+
+  .about-closing {
+    padding: 28px 22px;
+  }
+}

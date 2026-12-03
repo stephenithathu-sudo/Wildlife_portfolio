@@ -1,0 +1,29 @@
+:root {
+  /* Colour System */
+  --color-ivory: #f4f1e9;
+  --color-forest: #293a30;
+  --color-forest-hover: #1f2d25;
+  --color-sand: #a68d68;
+  --color-charcoal: #383a35;
+  --color-charcoal-muted: #5e6059;
+  --color-stone: #d9d7ca;
+  --color-stone-subtle: #eae7dd;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1200px;
+  --gutter-desktop: 64px;
+  --gutter-mobile: 20px;
+  --section-space-desktop: 112px;
+  --section-space-mobile: 64px;
+  --nav-height-desktop: 80px;
+  --nav-height-mobile: 68px;
+  --reading-width: 64ch;
+
+  /* Transitions */
+  --transition-fast: 180ms ease;
+  --transition-base: 260ms ease;
+}

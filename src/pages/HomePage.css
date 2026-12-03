@@ -1,0 +1,339 @@
+/* SECTION 2 — HERO (65–85% viewport, clear focal subject) */
+.home-hero {
+  width: 100%;
+}
+
+.home-hero__canvas {
+  position: relative;
+  width: 100%;
+  height: clamp(540px, 78vh, 840px);
+  overflow: hidden;
+  background-color: var(--color-forest);
+}
+
+.home-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.home-hero__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(24, 32, 27, 0.78) 0%,
+    rgba(24, 32, 27, 0.36) 38%,
+    rgba(24, 32, 27, 0.04) 72%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+.home-hero__overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 52px;
+}
+
+.home-hero__content {
+  max-width: 60ch;
+  color: var(--color-ivory);
+}
+
+.home-hero__headline {
+  color: var(--color-ivory);
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  line-height: 1.12;
+  font-weight: 500;
+}
+
+.home-hero__sub {
+  margin-top: 14px;
+  font-size: clamp(0.95rem, 1.15vw, 1.0625rem);
+  line-height: 1.65;
+  color: rgba(244, 241, 233, 0.92);
+  max-width: 52ch;
+}
+
+.home-hero__actions {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.home-hero__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 26px;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.home-hero__btn--primary {
+  background-color: var(--color-ivory);
+  color: var(--color-forest);
+  border: 1px solid var(--color-ivory);
+}
+
+.home-hero__btn--primary:hover {
+  background-color: var(--color-stone-subtle);
+  border-color: var(--color-stone-subtle);
+}
+
+.home-hero__btn--secondary {
+  background-color: rgba(41, 58, 48, 0.45);
+  color: var(--color-ivory);
+  border: 1px solid rgba(244, 241, 233, 0.65);
+}
+
+.home-hero__btn--secondary:hover {
+  background-color: rgba(41, 58, 48, 0.78);
+  border-color: var(--color-ivory);
+}
+
+/* SHARED SECTION HEADERS */
+.home-section-head {
+  margin-bottom: 44px;
+}
+
+.home-section-head h2 {
+  margin-top: 10px;
+}
+
+.home-section-head__left {
+  max-width: 58ch;
+}
+
+.home-section-head__desc {
+  margin-top: 12px;
+  color: var(--color-charcoal-muted);
+}
+
+.home-section-head--split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* SECTION 3 — INTRODUCTION */
+.home-intro {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.home-intro__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.home-intro__cta {
+  padding-top: 8px;
+}
+
+/* SECTION 4 — FEATURED PHOTOGRAPHY (Varied editorial proportions) */
+.home-gallery {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 44px 36px;
+  align-items: start;
+}
+
+.home-gallery__item {
+  display: block;
+}
+
+.home-gallery__item--1 {
+  grid-column: 1 / 6;
+}
+
+.home-gallery__item--2 {
+  grid-column: 6 / 13;
+}
+
+.home-gallery__item--3 {
+  grid-column: 1 / 7;
+}
+
+.home-gallery__item--4 {
+  grid-column: 7 / 13;
+}
+
+/* SECTION 5 — FIELD EXPERIENCE */
+.home-field {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.home-field__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.home-field__cta {
+  padding-top: 6px;
+}
+
+/* SECTION 6 — JOURNAL HIGHLIGHTS */
+.home-journal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+}
+
+.home-journal-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.home-journal-item__media {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.home-journal-item__title {
+  font-size: 1.375rem;
+  line-height: 1.24;
+}
+
+.home-journal-item__title a:hover {
+  color: var(--color-forest);
+}
+
+.home-journal-item__excerpt {
+  font-size: 0.9375rem;
+  color: var(--color-charcoal-muted);
+}
+
+.home-journal-item__link {
+  margin-top: 4px;
+  align-self: flex-start;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-forest);
+  border-bottom: 1px solid var(--color-sand);
+  padding-bottom: 2px;
+}
+
+.home-journal-item__link:hover {
+  border-bottom-color: var(--color-forest);
+}
+
+/* SECTION 7 — PRINT COLLECTION */
+.home-prints-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+}
+
+.home-print-item {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.home-print-item__mat {
+  padding: 20px;
+  background-color: var(--color-stone-subtle);
+  border: 1px solid var(--color-stone);
+  transition: border-color var(--transition-fast);
+}
+
+.home-print-item:hover .home-print-item__mat {
+  border-color: var(--color-forest);
+}
+
+.home-print-item__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.home-print-item__title {
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+
+.home-print-item__price {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-charcoal-muted);
+}
+
+/* SECTION 8 — INSTAGRAM */
+.home-ig-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.home-ig-item {
+  display: block;
+  transition: opacity var(--transition-fast);
+}
+
+.home-ig-item:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 960px) {
+  .home-intro,
+  .home-field {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .home-gallery {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .home-gallery__item--1,
+  .home-gallery__item--2,
+  .home-gallery__item--3,
+  .home-gallery__item--4 {
+    grid-column: auto;
+  }
+
+  .home-journal-grid,
+  .home-prints-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .home-ig-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-hero__canvas {
+    height: 76vh;
+    min-height: 460px;
+  }
+
+  .home-hero__overlay {
+    padding-bottom: 32px;
+  }
+}

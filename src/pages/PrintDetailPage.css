@@ -1,0 +1,140 @@
+.print-detail {
+  padding-top: 44px;
+}
+
+.print-detail__top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 28px;
+}
+
+.print-detail__back {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-charcoal-muted);
+}
+
+.print-detail__back:hover {
+  color: var(--color-forest);
+}
+
+.print-detail__layout {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.print-detail__mat {
+  padding: 32px;
+  background-color: var(--color-stone-subtle);
+  border: 1px solid var(--color-stone);
+}
+
+.print-detail__info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.print-detail__title {
+  margin-top: 4px;
+}
+
+.print-detail__note {
+  max-width: 48ch;
+}
+
+.print-detail__sizes {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.print-detail__size-btn {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 16px;
+  align-items: center;
+  padding: 14px 16px;
+  background: transparent;
+  border: 1px solid var(--color-stone);
+  cursor: pointer;
+  text-align: left;
+}
+
+.print-detail__size-btn:hover {
+  border-color: var(--color-charcoal);
+}
+
+.print-detail__size-btn.is-selected {
+  border-color: var(--color-forest);
+  background-color: var(--color-stone-subtle);
+}
+
+.print-detail__size-name {
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+
+.print-detail__size-dim,
+.print-detail__size-price {
+  font-size: 0.875rem;
+  color: var(--color-charcoal-muted);
+}
+
+.print-detail__price-row {
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-stone);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.print-detail__price {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.print-detail__form {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.print-detail__input {
+  flex: 1 1 220px;
+  height: 46px;
+  padding: 0 14px;
+  border: 1px solid var(--color-stone);
+  background-color: var(--color-ivory);
+  font-size: 0.9375rem;
+}
+
+.print-detail__confirmed {
+  padding: 18px 20px;
+  background-color: var(--color-stone-subtle);
+  border-left: 2px solid var(--color-forest);
+}
+
+.print-detail-missing {
+  margin: 12px 0 24px;
+}
+
+@media (max-width: 860px) {
+  .print-detail__layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .print-detail__mat {
+    padding: 18px;
+  }
+}

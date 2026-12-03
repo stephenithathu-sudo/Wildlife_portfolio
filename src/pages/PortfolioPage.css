@@ -1,0 +1,193 @@
+/* SECTION 1 — HERO */
+.portfolio-hero {
+  padding-top: 56px;
+}
+
+.portfolio-hero__head {
+  max-width: 58ch;
+}
+
+.portfolio-hero__title {
+  margin-top: 12px;
+}
+
+.portfolio-hero__sub {
+  margin-top: 16px;
+}
+
+.portfolio-hero__banner {
+  margin-top: 36px;
+}
+
+/* SECTION 2 — INTRO */
+.portfolio-intro {
+  padding-bottom: 12px;
+}
+
+/* SECTION 3 — CATEGORY FILTERS */
+.portfolio-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 32px;
+  padding-bottom: 28px;
+  border-top: 1px solid var(--color-stone);
+  border-bottom: 1px solid var(--color-stone);
+}
+
+.portfolio-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+}
+
+.portfolio-filter__btn {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 6px 0;
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-charcoal-muted);
+  cursor: pointer;
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.portfolio-filter__btn:hover {
+  color: var(--color-charcoal);
+}
+
+.portfolio-filter__btn.is-active {
+  color: var(--color-forest);
+  border-bottom-color: var(--color-forest);
+  font-weight: 600;
+}
+
+/* SECTION 4 — FEATURED GALLERY */
+.portfolio-gallery-section {
+  padding-top: 56px;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 56px 40px;
+  align-items: start;
+}
+
+.portfolio-card {
+  grid-column: span 6;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.portfolio-card--portrait {
+  grid-column: span 5;
+}
+
+.portfolio-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.portfolio-card__species {
+  font-size: 1.375rem;
+  line-height: 1.25;
+}
+
+.portfolio-card__caption {
+  font-size: 0.9375rem;
+  color: var(--color-charcoal-muted);
+  max-width: 48ch;
+}
+
+.portfolio-card__detail-link {
+  margin-top: 4px;
+  align-self: flex-start;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-forest);
+  border-bottom: 1px solid var(--color-sand);
+  padding-bottom: 2px;
+}
+
+.portfolio-card__detail-link:hover {
+  border-bottom-color: var(--color-forest);
+}
+
+.portfolio-empty {
+  padding: 56px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+/* SECTION 5 — FEATURED STORY */
+.portfolio-story {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.portfolio-story__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.portfolio-story__cta {
+  padding-top: 6px;
+}
+
+/* SECTION 6 — PRINT CTA */
+.portfolio-print-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 44px 48px;
+  background-color: var(--color-stone-subtle);
+  border: 1px solid var(--color-stone);
+}
+
+.portfolio-print-cta__text {
+  max-width: 58ch;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .portfolio-card,
+  .portfolio-card--portrait {
+    grid-column: auto;
+  }
+
+  .portfolio-story {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .portfolio-hero {
+    padding-top: 32px;
+  }
+
+  .portfolio-print-cta {
+    padding: 28px 22px;
+  }
+}
