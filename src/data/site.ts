@@ -10,8 +10,8 @@ export const SITE = {
   printCollectionName: 'Rift Valley Editions',
   location: 'Laikipia & Maasai Mara, Kenya',
   email: 'studio@dansonmwangi.example',
-  instagramHandle: '@dansonmwangi.wild',
-  instagramUrl: 'https://instagram.com',
+  instagramHandle: '@dansonmwangijnr',
+  instagramUrl: 'https://www.instagram.com/dansonmwangijnr/',
   shortBio:
     'Kenyan wildlife photographer and independent field guide documenting East Africa’s wild spaces through patient observation and natural history storytelling.',
   copyrightYear: '2026',
